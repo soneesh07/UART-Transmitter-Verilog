@@ -1,3 +1,6 @@
+> ⚠️ **This repository has moved.** The transmitter and receiver are now
+> merged into one project: **[soneesh07/UART-Verilog](https://github.com/soneesh07/UART-Verilog)**
+> (includes the self-checking TX→RX loopback test). This repo is archived and no longer updated.
 # UART Transmitter (Verilog HDL)
 
 An 8-bit UART (Universal Asynchronous Receiver Transmitter) Transmitter designed in **Verilog HDL**. The project implements a modular UART transmitter capable of serially transmitting 8-bit parallel data using a finite state machine (FSM), baud rate generator, bit counter, and shift register.
